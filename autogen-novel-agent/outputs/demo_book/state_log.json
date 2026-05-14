@@ -1,0 +1,222 @@
+[
+  {
+    "state": "INIT",
+    "detail": "workflow initialized",
+    "created_at": "2026-05-14T10:06:15.674407+00:00"
+  },
+  {
+    "state": "SERIES_OUTLINE_READY",
+    "detail": "lorebook initialized",
+    "created_at": "2026-05-14T10:06:15.675762+00:00"
+  },
+  {
+    "state": "CHAPTER_OUTLINE_READY",
+    "detail": "chapter outlines created",
+    "created_at": "2026-05-14T10:06:15.688083+00:00"
+  },
+  {
+    "state": "SCENE_BEAT_READY",
+    "detail": "ch_01_sc_01 beat created",
+    "created_at": "2026-05-14T10:06:15.699273+00:00"
+  },
+  {
+    "state": "SCENE_DRAFTED",
+    "detail": "ch_01_sc_01 drafted revision 1",
+    "created_at": "2026-05-14T10:06:15.711826+00:00"
+  },
+  {
+    "state": "SCENE_REVIEW_PASSED",
+    "detail": "ch_01_sc_01 passed review",
+    "created_at": "2026-05-14T10:06:15.729687+00:00"
+  },
+  {
+    "state": "LOREBOOK_UPDATED",
+    "detail": "ch_01_sc_01 lorebook updated",
+    "created_at": "2026-05-14T10:06:15.748214+00:00"
+  },
+  {
+    "state": "SCENE_BEAT_READY",
+    "detail": "ch_01_sc_02 beat created",
+    "created_at": "2026-05-14T10:06:15.766587+00:00"
+  },
+  {
+    "state": "SCENE_DRAFTED",
+    "detail": "ch_01_sc_02 drafted revision 1",
+    "created_at": "2026-05-14T10:06:15.782646+00:00"
+  },
+  {
+    "state": "SCENE_REVIEW_PASSED",
+    "detail": "ch_01_sc_02 passed review",
+    "created_at": "2026-05-14T10:06:15.796453+00:00"
+  },
+  {
+    "state": "LOREBOOK_UPDATED",
+    "detail": "ch_01_sc_02 lorebook updated",
+    "created_at": "2026-05-14T10:06:15.810889+00:00"
+  },
+  {
+    "state": "CHAPTER_COMPLETED",
+    "detail": "ch_01 completed",
+    "created_at": "2026-05-14T10:06:15.826393+00:00"
+  },
+  {
+    "state": "SCENE_BEAT_READY",
+    "detail": "ch_02_sc_01 beat created",
+    "created_at": "2026-05-14T10:06:15.842042+00:00"
+  },
+  {
+    "state": "SCENE_DRAFTED",
+    "detail": "ch_02_sc_01 drafted revision 1",
+    "created_at": "2026-05-14T10:06:15.860001+00:00"
+  },
+  {
+    "state": "SCENE_REVIEW_PASSED",
+    "detail": "ch_02_sc_01 passed review",
+    "created_at": "2026-05-14T10:06:15.878698+00:00"
+  },
+  {
+    "state": "LOREBOOK_UPDATED",
+    "detail": "ch_02_sc_01 lorebook updated",
+    "created_at": "2026-05-14T10:06:15.892903+00:00"
+  },
+  {
+    "state": "SCENE_BEAT_READY",
+    "detail": "ch_02_sc_02 beat created",
+    "created_at": "2026-05-14T10:06:15.907965+00:00"
+  },
+  {
+    "state": "SCENE_DRAFTED",
+    "detail": "ch_02_sc_02 drafted revision 1",
+    "created_at": "2026-05-14T10:06:15.930322+00:00"
+  },
+  {
+    "state": "SCENE_REVIEW_PASSED",
+    "detail": "ch_02_sc_02 passed review",
+    "created_at": "2026-05-14T10:06:15.955993+00:00"
+  },
+  {
+    "state": "LOREBOOK_UPDATED",
+    "detail": "ch_02_sc_02 lorebook updated",
+    "created_at": "2026-05-14T10:06:15.977995+00:00"
+  },
+  {
+    "state": "CHAPTER_COMPLETED",
+    "detail": "ch_02 completed",
+    "created_at": "2026-05-14T10:06:15.999235+00:00"
+  },
+  {
+    "state": "BOOK_COMPLETED",
+    "detail": "book workflow completed",
+    "created_at": "2026-05-14T10:06:16.023061+00:00"
+  },
+  {
+    "state": "INIT",
+    "detail": "workflow initialized",
+    "created_at": "2026-05-14T10:07:36.543318+00:00"
+  },
+  {
+    "state": "SERIES_OUTLINE_READY",
+    "detail": "lorebook initialized",
+    "created_at": "2026-05-14T10:07:36.544134+00:00"
+  },
+  {
+    "state": "CHAPTER_OUTLINE_READY",
+    "detail": "chapter outlines created",
+    "created_at": "2026-05-14T10:07:36.565149+00:00"
+  },
+  {
+    "state": "SCENE_BEAT_READY",
+    "detail": "ch_01_sc_01 beat created",
+    "created_at": "2026-05-14T10:07:36.571375+00:00"
+  },
+  {
+    "state": "SCENE_DRAFTED",
+    "detail": "ch_01_sc_01 drafted revision 1",
+    "created_at": "2026-05-14T10:07:36.589860+00:00"
+  },
+  {
+    "state": "SCENE_REVIEW_PASSED",
+    "detail": "ch_01_sc_01 passed review",
+    "created_at": "2026-05-14T10:07:36.609658+00:00"
+  },
+  {
+    "state": "LOREBOOK_UPDATED",
+    "detail": "ch_01_sc_01 lorebook updated",
+    "created_at": "2026-05-14T10:07:36.626085+00:00"
+  },
+  {
+    "state": "SCENE_BEAT_READY",
+    "detail": "ch_01_sc_02 beat created",
+    "created_at": "2026-05-14T10:07:36.642996+00:00"
+  },
+  {
+    "state": "SCENE_DRAFTED",
+    "detail": "ch_01_sc_02 drafted revision 1",
+    "created_at": "2026-05-14T10:07:36.660839+00:00"
+  },
+  {
+    "state": "SCENE_REVIEW_PASSED",
+    "detail": "ch_01_sc_02 passed review",
+    "created_at": "2026-05-14T10:07:36.675891+00:00"
+  },
+  {
+    "state": "LOREBOOK_UPDATED",
+    "detail": "ch_01_sc_02 lorebook updated",
+    "created_at": "2026-05-14T10:07:36.691585+00:00"
+  },
+  {
+    "state": "CHAPTER_COMPLETED",
+    "detail": "ch_01 completed",
+    "created_at": "2026-05-14T10:07:36.707993+00:00"
+  },
+  {
+    "state": "SCENE_BEAT_READY",
+    "detail": "ch_02_sc_01 beat created",
+    "created_at": "2026-05-14T10:07:36.720593+00:00"
+  },
+  {
+    "state": "SCENE_DRAFTED",
+    "detail": "ch_02_sc_01 drafted revision 1",
+    "created_at": "2026-05-14T10:07:36.735925+00:00"
+  },
+  {
+    "state": "SCENE_REVIEW_PASSED",
+    "detail": "ch_02_sc_01 passed review",
+    "created_at": "2026-05-14T10:07:36.754912+00:00"
+  },
+  {
+    "state": "LOREBOOK_UPDATED",
+    "detail": "ch_02_sc_01 lorebook updated",
+    "created_at": "2026-05-14T10:07:36.776036+00:00"
+  },
+  {
+    "state": "SCENE_BEAT_READY",
+    "detail": "ch_02_sc_02 beat created",
+    "created_at": "2026-05-14T10:07:36.789789+00:00"
+  },
+  {
+    "state": "SCENE_DRAFTED",
+    "detail": "ch_02_sc_02 drafted revision 1",
+    "created_at": "2026-05-14T10:07:36.809229+00:00"
+  },
+  {
+    "state": "SCENE_REVIEW_PASSED",
+    "detail": "ch_02_sc_02 passed review",
+    "created_at": "2026-05-14T10:07:36.826417+00:00"
+  },
+  {
+    "state": "LOREBOOK_UPDATED",
+    "detail": "ch_02_sc_02 lorebook updated",
+    "created_at": "2026-05-14T10:07:36.842148+00:00"
+  },
+  {
+    "state": "CHAPTER_COMPLETED",
+    "detail": "ch_02 completed",
+    "created_at": "2026-05-14T10:07:36.857975+00:00"
+  },
+  {
+    "state": "BOOK_COMPLETED",
+    "detail": "book workflow completed",
+    "created_at": "2026-05-14T10:07:36.871320+00:00"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "book_id": "demo_book",
+  "title": "青石城追索",
+  "genre": "悬疑冒险",
+  "target_style": "第三人称限制视角，冷静、克制、偏写实",
+  "volumes": 1,
+  "chapters": 2,
+  "scenes_per_chapter": 2,
+  "premise": "李明在城外伏击中受伤，带着密信逃入青石城，试图在敌方全面搜捕前查明追杀自己的真正源头。",
+  "characters": [
+    {
+      "id": "li_ming",
+      "name": "李明",
+      "appearance": "黑衣，左臂受伤",
+      "personality": [
+        "谨慎",
+        "克制",
+        "多疑"
+      ],
+      "speech_style": "少言，句子短",
+      "motivation": "找出追杀源头",
+      "location": "青石城西街",
+      "inventory": [
+        "短刀",
+        "碎银",
+        "密信"
+      ],
+      "status": [
+        "左臂受伤",
+        "被追捕"
+      ]
+    }
+  ],
+  "world_rules": [
+    "城内夜禁严格执行",
+    "修行者不可在城中公开斗法"
+  ],
+  "locations": [
+    {
+      "id": "qingshi_west_street",
+      "name": "青石城西街",
+      "description": "靠近城门的旧街，夜里行人稀少，客栈和粮铺混杂。"
+    },
+    {
+      "id": "old_inn",
+      "name": "旧客栈",
+      "description": "门面陈旧，后院窄小，掌柜警觉。"
+    }
+  ],
+  "plot_facts": [
+    "李明已在城外遭遇伏击并负伤",
+    "李明携带一封来历不明的密信"
+  ]
+}

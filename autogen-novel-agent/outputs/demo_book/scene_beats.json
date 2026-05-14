@@ -1,0 +1,52 @@
+[
+  {
+    "chapter_id": "ch_01",
+    "scene_id": "ch_01_sc_01",
+    "continuity_anchor": "承接序幕，主角带伤进入青石城。",
+    "characters": [
+      "李明"
+    ],
+    "core_conflict": "李明忍着伤势穿过西街，寻找暂时藏身处，同时观察城门附近是否有人追来。",
+    "scene_result": "李明确认城门守卫比平时更多，判断搜捕已经提前开始。",
+    "pov": "第三人称限制视角-李明",
+    "target_words": 1000
+  },
+  {
+    "chapter_id": "ch_01",
+    "scene_id": "ch_01_sc_02",
+    "continuity_anchor": "承接序幕，主角带伤进入青石城。",
+    "characters": [
+      "李明",
+      "掌柜"
+    ],
+    "core_conflict": "李明在旧客栈试探掌柜口风，想低调住下，又怕对方已经被收买。",
+    "scene_result": "李明得知城门提前封锁，且今晚有陌生人打听过带伤外来客。",
+    "pov": "第三人称限制视角-李明",
+    "target_words": 1000
+  },
+  {
+    "chapter_id": "ch_02",
+    "scene_id": "ch_02_sc_01",
+    "continuity_anchor": "承接上一章结尾，主角已经意识到城中搜捕升级。",
+    "characters": [
+      "李明"
+    ],
+    "core_conflict": "李明拆看密信外层痕迹，试图确认送信人是否故意将他引入青石城。",
+    "scene_result": "李明发现密信封口被二次处理，确认送信链条里另有第三方插手。",
+    "pov": "第三人称限制视角-李明",
+    "target_words": 1000
+  },
+  {
+    "chapter_id": "ch_02",
+    "scene_id": "ch_02_sc_02",
+    "continuity_anchor": "承接上一章结尾，主角已经意识到城中搜捕升级。",
+    "characters": [
+      "李明",
+      "掌柜"
+    ],
+    "core_conflict": "李明再次试探掌柜，逼问打听自己的人具体特征，同时权衡是否连夜转移。",
+    "scene_result": "李明锁定一名与旧案有关的青衣访客，决定主动出门追查。",
+    "pov": "第三人称限制视角-李明",
+    "target_words": 1000
+  }
+]
